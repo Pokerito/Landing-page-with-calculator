@@ -1,0 +1,179 @@
+:root {
+  --primary-color: #007bff;
+  --bg-color: #f4f4f9;
+  --text-color: #333;
+  --calc-bg: #fff;
+  --btn-bg: #f0f0f0;
+  --btn-hover: #e0e0e0;
+  --operator-color: #ff9f43;
+  --func-color: #54a0ff;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+#app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  padding: 1rem 2rem;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+header a {
+  text-decoration: none;
+  color: var(--primary-color);
+}
+
+/* Landing Page */
+.landing-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
+}
+
+.hero h2 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.cta-button {
+  display: inline-block;
+  background-color: var(--primary-color);
+  color: white;
+  padding: 1rem 2rem;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 1rem;
+  transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+  background-color: #0056b3;
+}
+
+.features {
+  display: flex;
+  gap: 2rem;
+  margin-top: 4rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.feature-card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  width: 250px;
+}
+
+/* Calculator */
+.calculator-main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.calculator-container {
+  background-color: var(--calc-bg);
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  overflow: hidden;
+  width: 350px;
+}
+
+.display {
+  background-color: #222;
+  color: white;
+  padding: 1.5rem;
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  height: 100px;
+}
+
+.previous-operand {
+  color: rgba(255,255,255,0.75);
+  font-size: 1rem;
+  min-height: 1.2rem;
+}
+
+.current-operand {
+  font-size: 2rem;
+  word-wrap: break-word;
+  word-break: break-all;
+}
+
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  background-color: #ccc;
+}
+
+button {
+  height: 60px;
+  border: none;
+  font-size: 1.25rem;
+  background-color: var(--btn-bg);
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  background-color: var(--btn-hover);
+}
+
+.span-two {
+  grid-column: span 2;
+}
+
+button[data-operator] {
+  background-color: #ffeaa7;
+  color: #d35400;
+}
+
+button[data-func] {
+  background-color: #dff9fb;
+  color: #2980b9;
+}
+
+.equal-btn {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.equal-btn:hover {
+  background-color: #0056b3;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #eee;
+  font-size: 0.9rem;
+}
